@@ -1,5 +1,8 @@
 # AI Tools Repository
 
+> **📦 This repository has been merged into [tech-toolbox](https://github.com/BenWatson2000/tech-toolbox).**
+> All of the content below (tools overview, modes and workflows, context windows, prompt patterns, labs, checklists, and templates) now lives in the tech-toolbox README, where it is kept up to date. Please head there for the latest version.
+
 A practical, workshop-ready learning repo for comparing and using modern AI coding tools.
 
 ## What You Will Learn
